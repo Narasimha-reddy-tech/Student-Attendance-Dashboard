@@ -23,22 +23,6 @@ A simple **Student Attendance Dashboard** that allows teachers to log in, add st
 
 ---
 
-## 📂 Project Structure
-
-frontend/
-├─ src/components/ # Reusable components (StudentCard, Button, Input)
-├─ src/pages/ # Pages (LoginPage, StudentListPage, AttendanceSummaryPage)
-├─ src/api/ # API helper functions
-└─ App.jsx
-
-backend/
-├─ models/ # MongoDB schemas (Student.js, Attendance.js)
-├─ routes/ # Express routes (studentRoutes.js, attendance.js)
-├─ controllers/ # Route logic
-└─ server.js
-
----
-
 ## ⚙️ Setup Instructions
 
 ### Backend
