@@ -1,0 +1,70 @@
+/* =================== STUDENT CARD STYLING =================== */
+.student-card {
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 20px;
+    margin-bottom: 20px;
+    position: relative;
+    background: linear-gradient(135deg, #ff7e5f 0%, #feb47b 100%);
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s forwards;
+}
+
+.student-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Title */
+.student-card .card-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+/* Card Text */
+.student-card .card-text {
+    font-size: 1rem;
+    margin-bottom: 3px;
+    font-weight: 500;
+}
+
+.student-card::after {
+    content: '';
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    opacity: 0.08;
+    top: -25px;
+    right: -25px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+/* Keyframes */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive  */
+@media (max-width: 768px) {
+    .student-card .card-title {
+        font-size: 1.15rem;
+    }
+
+    .student-card .card-text {
+        font-size: 0.95rem;
+    }
+}

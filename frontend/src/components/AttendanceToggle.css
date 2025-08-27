@@ -1,0 +1,32 @@
+/* Attendance Toggle Button */
+.attendance-btn {
+    padding: 8px 18px;
+    font-weight: 600;
+    border-radius: 12px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Present Gradient */
+.present-btn {
+    background: linear-gradient(135deg, #28a745 0%, #71dd8a 100%);
+}
+
+.present-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Absent Gradient */
+.absent-btn {
+    background: linear-gradient(135deg, #dc3545 0%, #ff6b6b 100%);
+}
+
+.absent-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}

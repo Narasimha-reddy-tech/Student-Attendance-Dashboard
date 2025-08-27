@@ -1,0 +1,105 @@
+/* =================== HEADING STYLES =================== */
+.student-heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(270deg, #4e54c8, #8f94fb, #11998e, #38ef7d, #ff416c, #ff4b2b);
+    background-size: 1200% 1200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientShift 8s ease infinite, slideInDown 0.8s ease forwards;
+}
+
+/* =================== STUDENT CARDS =================== */
+.student-card {
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+    padding: 25px 20px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #4e54c8 0%, #8f94fb 100%);
+    color: #fff;
+    animation: fadeInUp 0.6s forwards;
+}
+
+/* Hover effect */
+.student-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.student-card::after {
+    content: '';
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    opacity: 0.08;
+    top: -25px;
+    right: -25px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+/* Card text */
+.student-card h5 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.student-card p {
+    margin-bottom: 3px;
+}
+
+/* =================== ANIMATIONS =================== */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes slideInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================== RESPONSIVE =================== */
+@media (max-width: 768px) {
+    .student-card h5 {
+        font-size: 1.2rem;
+    }
+
+    .student-heading {
+        font-size: 2rem;
+    }
+}

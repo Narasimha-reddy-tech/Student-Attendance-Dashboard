@@ -1,0 +1,78 @@
+/* Full-page gradient only for login page */
+.login-container {
+    width: 100%;
+    height: 100vh;
+    /* full viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(-45deg, #4e54c8, #8f94fb, #11998e, #38ef7d);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Login card styling */
+.login-card {
+    border-radius: 20px;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-heading {
+    font-weight: 700;
+    font-size: 1.8rem;
+    background: linear-gradient(90deg, #4e54c8, #8f94fb, #11998e, #38ef7d);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientAnimation 8s ease infinite;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 12px;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #4e54c8;
+    box-shadow: 0 0 8px rgba(78, 84, 200, 0.3);
+}
+
+/* Buttons */
+.btn-primary {
+    border-radius: 12px;
+    padding: 10px;
+    font-weight: 600;
+    background-color: #4e54c8;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #8f94fb;
+}
